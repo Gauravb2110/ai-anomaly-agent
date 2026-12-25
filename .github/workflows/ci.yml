@@ -19,6 +19,6 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
       - name: Run pytest suite
-        run: pytest -v
+        run: python -m pytest -v
       - name: Run CLI pipeline smoke check
         run: python main.py --input data/ecommerce_kpis.xlsx --sheet Daily_KPIs
